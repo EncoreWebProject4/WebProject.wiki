@@ -30,7 +30,7 @@
 | 분류 | 내용 |
 | --------------- | ---------------------- |
 | usecase name | 의사 결정 버튼 |
-| usecase description | 선택에 어려움이 있는 질문에 대해 아무거나 골라준다. |
+| usecase description | Yes or No |
 | actor | 사용자 |
-| goal | 질문에 대한 응답을 선택해준다. |
-| basic flow | 1. 질문을 입력한다.<br> 2. 그에 따른 응답을 입력한다.<br> 3. 응답에서 하나를 랜덤으로 골라준다. |
+| goal | 선택을 도와준다. |
+| basic flow | 1. 의사 결정 버튼을 누른다<br> 2. Yes 아니면 No를 보여준다. |
