@@ -1,7 +1,7 @@
 # SRS
 ## 기본사항
 * 개발 이유 : 사용자가 보다 쉬운 선택을 할 수 있도록 도와준다.
-
+* M : Main CF : ChoiceFood CR : ChoiceRoad CB : ChoiceButton
 | 프로젝트 명 | 골라조 |
 |-----------|---------|
 
