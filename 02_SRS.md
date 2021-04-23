@@ -5,6 +5,7 @@ M : Main <br>
 CF : ChoiceFood <br>
 CR : ChoiceRoad <br>
 CB : ChoiceButton<br>
+B : Board <br>
 
 | 프로젝트 명 | 골라조 |
 |-----------|---------|
