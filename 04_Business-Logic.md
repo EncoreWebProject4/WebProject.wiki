@@ -2,10 +2,10 @@
 ![image](https://user-images.githubusercontent.com/67588446/115851082-8845f080-a461-11eb-98d5-d7fd7a651dfa.png)
 
 ## INDEX
-![image](https://user-images.githubusercontent.com/67588446/115848537-f0df9e00-a45e-11eb-8e4d-e52b2e27c7ba.png)
+![image](https://user-images.githubusercontent.com/67588446/116051019-1f55b700-a6b3-11eb-8f38-b4cc86479417.png)
 
 ## USER
-![image](https://user-images.githubusercontent.com/67588446/115846212-a1986e00-a45c-11eb-9b5e-80e1708cc6a3.png)
+![image](https://user-images.githubusercontent.com/67588446/116052259-68f2d180-a6b4-11eb-905e-53c8b9fb1032.png)
 
 ## FOOD
 ![image](https://user-images.githubusercontent.com/67588446/115850750-29807700-a461-11eb-865f-ba56f40751c8.png)
