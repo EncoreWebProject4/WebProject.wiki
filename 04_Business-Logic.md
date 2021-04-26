@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/67588446/115851082-8845f080-a461-11eb-98d5-d7fd7a651dfa.png)
 
 ## INDEX
-![image](https://user-images.githubusercontent.com/67588446/116051019-1f55b700-a6b3-11eb-8f38-b4cc86479417.png)
+![image](https://user-images.githubusercontent.com/67588446/116052767-e9193700-a6b4-11eb-8dd5-77946c5c416b.png)
 
 ## USER
 ![image](https://user-images.githubusercontent.com/67588446/116052259-68f2d180-a6b4-11eb-905e-53c8b9fb1032.png)
