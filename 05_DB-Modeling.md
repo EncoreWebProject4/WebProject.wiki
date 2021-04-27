@@ -127,7 +127,7 @@ CREATE TABLE IF NOT EXISTS `gollajodb`.`boards` (
   `question` VARCHAR(2000) NOT NULL,
   `answer1` VARCHAR(200) NOT NULL,
   `answer2` VARCHAR(200) NOT NULL,
-  `view_count` INT NOT NULL,
+  `view_count` INT NOT NULL DEFAULT 0,
   `register_datetime` DATETIME NOT NULL,
   `modify_datetime` DATETIME NOT NULL,
   PRIMARY KEY (`board_idx`),
