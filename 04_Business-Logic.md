@@ -16,4 +16,4 @@
 ## ~~BUTTON~~
 
 ## BOARD
-![image](https://user-images.githubusercontent.com/67588446/115882248-8b53d780-a487-11eb-81b4-636e3846c276.png)
+![image](https://user-images.githubusercontent.com/67588446/116330613-dd3e8980-a808-11eb-8c42-b7e0785d02be.png)
