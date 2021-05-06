@@ -6,7 +6,7 @@
 ![image](https://user-images.githubusercontent.com/67588446/116019361-016e5f00-a67f-11eb-9f9c-1bfa45aeebde.png)
 ### USER, BOARD
 **boards에 view_count 추가**<br>
-![image](https://user-images.githubusercontent.com/67588446/116020314-003e3180-a681-11eb-8932-a54d2356f108.png)
+![image](https://user-images.githubusercontent.com/67588446/117251647-ec17e280-ae7f-11eb-87c7-b079c91e90e6.png)
 
 ## Forward
 ```
