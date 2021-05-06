@@ -60,12 +60,12 @@ CREATE TABLE IF NOT EXISTS `gollajodb`.`foods_tastes` (
   CONSTRAINT `fk_foods_tastes_foods`
     FOREIGN KEY (`food_idx`)
     REFERENCES `gollajodb`.`foods` (`food_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_foods_tastes_tastes1`
     FOREIGN KEY (`taste_idx`)
     REFERENCES `gollajodb`.`tastes` (`taste_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
@@ -93,12 +93,12 @@ CREATE TABLE IF NOT EXISTS `gollajodb`.`foods_cases` (
   CONSTRAINT `fk_foods_cases_foods1`
     FOREIGN KEY (`food_idx`)
     REFERENCES `gollajodb`.`foods` (`food_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_foods_cases_cases1`
     FOREIGN KEY (`case_idx`)
     REFERENCES `gollajodb`.`cases` (`case_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
@@ -135,7 +135,7 @@ CREATE TABLE IF NOT EXISTS `gollajodb`.`boards` (
   CONSTRAINT `fk_boards_users1`
     FOREIGN KEY (`user_idx`)
     REFERENCES `gollajodb`.`users` (`user_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
@@ -154,7 +154,7 @@ CREATE TABLE IF NOT EXISTS `gollajodb`.`board_votes` (
   CONSTRAINT `fk_board_votes_users1`
     FOREIGN KEY (`user_idx`)
     REFERENCES `gollajodb`.`users` (`user_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_board_votes_boards1`
     FOREIGN KEY (`board_idx`)
@@ -180,12 +180,12 @@ CREATE TABLE IF NOT EXISTS `gollajodb`.`comments` (
   CONSTRAINT `fk_comments_users1`
     FOREIGN KEY (`user_idx`)
     REFERENCES `gollajodb`.`users` (`user_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_comments_boards1`
     FOREIGN KEY (`board_idx`)
     REFERENCES `gollajodb`.`boards` (`board_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
@@ -203,12 +203,12 @@ CREATE TABLE IF NOT EXISTS `gollajodb`.`comment_likes` (
   CONSTRAINT `fk_comment_likes_users1`
     FOREIGN KEY (`user_idx`)
     REFERENCES `gollajodb`.`users` (`user_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION,
   CONSTRAINT `fk_comment_likes_comments1`
     FOREIGN KEY (`comment_idx`)
     REFERENCES `gollajodb`.`comments` (`comment_idx`)
-    ON DELETE NO ACTION
+    ON DELETE CASCADE
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
