@@ -8,4 +8,4 @@
 
 ## 골라조 게시판
 
-![3](https://user-images.githubusercontent.com/61110132/118909045-5f7c2280-b95d-11eb-9b1e-273630d93263.PNG)bProject/blob/main/UsecaseDiagram/usecase_3.png)
+![3](https://user-images.githubusercontent.com/61110132/118909045-5f7c2280-b95d-11eb-9b1e-273630d93263.PNG)
